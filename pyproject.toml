@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atlas-aesthetic-core"
+version = "0.1.0"
+description = "Framework-neutral, evidence-based AI design judgment"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+atlas-aesthetics = "atlas_aesthetics.__main__:main"
+
+[tool.setuptools]
+packages=["atlas_aesthetics"]
+
+[tool.setuptools.package-data]
+atlas_aesthetics = ["*.json"]
