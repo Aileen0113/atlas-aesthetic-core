@@ -1,0 +1,217 @@
+{
+  "profile": "mobile",
+  "product": "睡眠日记",
+  "audience": "希望了解生活节律的人",
+  "goal": "记录并查看睡眠趋势",
+  "constraints": "无需替代医学判断",
+  "design_intent": "小屏可用、触控与可访问性、反馈直接",
+  "before_build": [
+    "确定主任务、情绪与品牌边界，优先现有产品资产。",
+    "生成并比较至少两个构图方向，选方向而非固定视觉风格。",
+    "制定色彩、字体、间距、尺寸、布局及状态 token；说明动效用途。"
+  ],
+  "priorities": [
+    {
+      "dimension": "interaction",
+      "name": "交互与状态",
+      "weight": 13,
+      "rules": [
+        "INT-01",
+        "INT-02",
+        "INT-03"
+      ]
+    },
+    {
+      "dimension": "scale",
+      "name": "尺寸与比例",
+      "weight": 10,
+      "rules": [
+        "SIZ-01",
+        "SIZ-02",
+        "SIZ-03"
+      ]
+    },
+    {
+      "dimension": "layout",
+      "name": "布局与响应式",
+      "weight": 10,
+      "rules": [
+        "LAY-01",
+        "LAY-02",
+        "LAY-03"
+      ]
+    },
+    {
+      "dimension": "accessibility",
+      "name": "无障碍与包容",
+      "weight": 10,
+      "rules": [
+        "ACC-01",
+        "ACC-02",
+        "ACC-03"
+      ]
+    },
+    {
+      "dimension": "typography",
+      "name": "字体与排版",
+      "weight": 9,
+      "rules": [
+        "TYP-01",
+        "TYP-02",
+        "TYP-03"
+      ]
+    },
+    {
+      "dimension": "psychology",
+      "name": "用户心理与认知",
+      "weight": 9,
+      "rules": [
+        "PSY-01",
+        "PSY-02",
+        "PSY-03"
+      ]
+    },
+    {
+      "dimension": "color",
+      "name": "颜色与材质",
+      "weight": 7,
+      "rules": [
+        "COL-01",
+        "COL-02",
+        "COL-03"
+      ]
+    },
+    {
+      "dimension": "direction",
+      "name": "场景与审美方向",
+      "weight": 6,
+      "rules": [
+        "DIR-01",
+        "DIR-02",
+        "DIR-03"
+      ]
+    },
+    {
+      "dimension": "spacing",
+      "name": "间距与节奏",
+      "weight": 6,
+      "rules": [
+        "SPA-01",
+        "SPA-02",
+        "SPA-03"
+      ]
+    },
+    {
+      "dimension": "motion",
+      "name": "动态与动效",
+      "weight": 6,
+      "rules": [
+        "MOT-01",
+        "MOT-02",
+        "MOT-03"
+      ]
+    },
+    {
+      "dimension": "performance",
+      "name": "性能与韧性",
+      "weight": 6,
+      "rules": [
+        "PER-01",
+        "PER-02",
+        "PER-03"
+      ]
+    },
+    {
+      "dimension": "imagery",
+      "name": "图像、图标与细节",
+      "weight": 5,
+      "rules": [
+        "IMG-01",
+        "IMG-02",
+        "IMG-03"
+      ]
+    },
+    {
+      "dimension": "ethics",
+      "name": "信任与动销伦理",
+      "weight": 3,
+      "rules": [
+        "ETH-01",
+        "ETH-02",
+        "ETH-03"
+      ]
+    }
+  ],
+  "hard_gates": [
+    {
+      "id": "DIR-01",
+      "criterion": "在设计前标记主任务、用户、场景和情绪目标；说明选择的视觉语言为何符合任务。",
+      "evidence": "产品 brief / 主路径 / 设计方向理由"
+    },
+    {
+      "id": "COL-02",
+      "criterion": "错误、成功、选择等使用文本或可区分形态补充颜色，灰度下仍能判断。",
+      "evidence": "灰度截图及各状态对照"
+    },
+    {
+      "id": "SIZ-02",
+      "criterion": "验证指针目标满足 WCAG 2.2 AA 的 24×24 CSS px 条件或注明适用例外；触屏优先更宽裕空间并符合平台规范。",
+      "evidence": "目标尺寸或适用例外、触屏验证"
+    },
+    {
+      "id": "LAY-02",
+      "criterion": "在适用的 WCAG 2.2 AA 重排条件下验证窄宽度与缩放，不产生阻碍阅读或使用的横向滚动；双向表格等例外须注明。",
+      "evidence": "典型手机宽度 / 320 CSS px / 适用例外"
+    },
+    {
+      "id": "TYP-03",
+      "criterion": "检查文本放大至 200% 仍可读可用；长标题、数字、URL、错误信息不会被无意义截断。",
+      "evidence": "200% 放大截图及长字符串示例"
+    },
+    {
+      "id": "INT-01",
+      "criterion": "所有关键互动有明确动作名；可见控件真实可操作，不仅依赖 hover/拖动，键盘路径不能被阻塞。",
+      "evidence": "键盘走查 / 触屏路径及完成功能"
+    },
+    {
+      "id": "INT-03",
+      "criterion": "提交、删除、支付等根据风险设置确认、撤销或复核；不因模糊反馈产生重复操作。",
+      "evidence": "真实或沙盒任务测试、错误恢复记录"
+    },
+    {
+      "id": "MOT-03",
+      "criterion": "遵循 prefers-reduced-motion，必要时提供立即结束或暂停控制；不会产生无法绕开的闪烁、滚动或自动运动。",
+      "evidence": "减少动效实测、自动运动控制验证"
+    },
+    {
+      "id": "ACC-01",
+      "criterion": "按 WCAG 2.2 AA 测量适用的文字对比度：普通文字至少 4.5:1，大文字至少 3:1；适用非文本控件按相应准则。",
+      "evidence": "逐项对比度测量、背景色与例外依据"
+    },
+    {
+      "id": "ACC-02",
+      "criterion": "关键流程可用键盘完成；焦点可见且不被遮挡，顺序合理；有必要的可访问名称和角色。",
+      "evidence": "键盘实测、焦点截图、语义检验"
+    },
+    {
+      "id": "ACC-03",
+      "criterion": "给有信息意义的图像可用替代文本、表单明确标签、错误解释；多媒体按适用标准提供替代。",
+      "evidence": "语义树检查、表单/媒体测试"
+    },
+    {
+      "id": "ETH-01",
+      "criterion": "涉及交易或订阅时，在确认前清晰展示总价、条件与取消路径；营销承诺与交付一致。",
+      "evidence": "测试结账/订阅路径、价格说明或不适用理由"
+    },
+    {
+      "id": "ETH-02",
+      "criterion": "不采用虚假倒计时、假库存、隐藏拒绝、误导性默认选择或阻止取消的布局。",
+      "evidence": "弹窗、订阅/同意控件或相关流程审查"
+    }
+  ],
+  "handoff": [
+    "输出至少两个代表尺寸截图、关键状态截图、可操作原型或代码。",
+    "对照证据填写 audit JSON；未知使用 unreviewed。",
+    "先处理硬门槛失败，再改善较高权重的维度，最后复查真实渲染。"
+  ]
+}

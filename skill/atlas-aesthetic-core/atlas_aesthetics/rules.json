@@ -1,0 +1,694 @@
+{
+  "schema_version": 1,
+  "version": "0.1.0",
+  "verified_at": "2026-12-26",
+  "license": "MIT",
+  "description": "Original framework-neutral design judgment synthesis; not official upstream content.",
+  "dimensions": [
+    {
+      "id": "direction",
+      "name": "场景与审美方向",
+      "name_en": "Purpose, brand fit and art direction"
+    },
+    {
+      "id": "color",
+      "name": "颜色与材质",
+      "name_en": "Color, contrast and visual depth"
+    },
+    {
+      "id": "scale",
+      "name": "尺寸与比例",
+      "name_en": "Sizing, targets and hierarchy"
+    },
+    {
+      "id": "spacing",
+      "name": "间距与节奏",
+      "name_en": "Spacing, alignment and rhythm"
+    },
+    {
+      "id": "layout",
+      "name": "布局与响应式",
+      "name_en": "Grid, composition and reflow"
+    },
+    {
+      "id": "typography",
+      "name": "字体与排版",
+      "name_en": "Type hierarchy, measure and language"
+    },
+    {
+      "id": "imagery",
+      "name": "图像、图标与细节",
+      "name_en": "Imagery, iconography and craftsmanship"
+    },
+    {
+      "id": "interaction",
+      "name": "交互与状态",
+      "name_en": "Interaction and state clarity"
+    },
+    {
+      "id": "motion",
+      "name": "动态与动效",
+      "name_en": "Motion intent, timing and accessibility"
+    },
+    {
+      "id": "psychology",
+      "name": "用户心理与认知",
+      "name_en": "Cognition, decision and mental models"
+    },
+    {
+      "id": "accessibility",
+      "name": "无障碍与包容",
+      "name_en": "Accessible, inclusive use"
+    },
+    {
+      "id": "performance",
+      "name": "性能与韧性",
+      "name_en": "Responsive feedback and resilience"
+    },
+    {
+      "id": "ethics",
+      "name": "信任与动销伦理",
+      "name_en": "Trust, ethical conversion and clarity"
+    }
+  ],
+  "sources": [
+    {
+      "id": "uipro",
+      "name": "UI UX Pro Max",
+      "author": "Next Level Builder",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "license_or_access": "MIT (root LICENSE; check CLI separately)",
+      "focus": "Contextual color, typography, UX and product guidance"
+    },
+    {
+      "id": "impeccable",
+      "name": "Impeccable",
+      "author": "Paul Bakaus",
+      "url": "https://github.com/pbakaus/impeccable",
+      "license_or_access": "Apache-2.0",
+      "focus": "Critique, audit, implementation and rendered polish"
+    },
+    {
+      "id": "taste",
+      "name": "Taste Skill",
+      "author": "Leonxlnx",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "license_or_access": "MIT",
+      "focus": "Art direction, reference selection, browser verification"
+    },
+    {
+      "id": "vercel",
+      "name": "Web Interface Guidelines",
+      "author": "Vercel Labs",
+      "url": "https://github.com/vercel-labs/web-interface-guidelines",
+      "license_or_access": "MIT",
+      "focus": "Observable interaction, accessibility and web robustness"
+    },
+    {
+      "id": "anthropic",
+      "name": "Frontend Design Skill",
+      "author": "Anthropic",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+      "license_or_access": "Apache-2.0 (skill-specific LICENSE.txt)",
+      "focus": "Original art direction and non-generic design"
+    },
+    {
+      "id": "openai",
+      "name": "Frontend App Builder",
+      "author": "OpenAI",
+      "url": "https://github.com/openai/plugins/tree/main/plugins/build-web-apps/skills/frontend-app-builder",
+      "license_or_access": "MIT (build-web-apps plugin metadata)",
+      "focus": "Reference-to-render, component system and browser QA"
+    },
+    {
+      "id": "wcag",
+      "name": "WCAG 2.2",
+      "author": "W3C",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "license_or_access": "Published standard; not an OSS code claim",
+      "focus": "Accessibility success criteria"
+    },
+    {
+      "id": "apg",
+      "name": "ARIA Authoring Practices",
+      "author": "W3C WAI",
+      "url": "https://www.w3.org/WAI/ARIA/apg/",
+      "license_or_access": "Published guidance; not an OSS code claim",
+      "focus": "Keyboard, focus and semantic patterns"
+    },
+    {
+      "id": "laws",
+      "name": "Laws of UX",
+      "author": "Jon Yablonski",
+      "url": "https://lawsofux.com/laws/",
+      "license_or_access": "Published reference; not an OSS code claim",
+      "focus": "Cognitive load, Fitts's law, grouping, mental models"
+    },
+    {
+      "id": "nng",
+      "name": "Usability Heuristics",
+      "author": "Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+      "license_or_access": "Published reference; not an OSS code claim",
+      "focus": "Feedback, error prevention, match real world, consistency"
+    },
+    {
+      "id": "vitals",
+      "name": "Core Web Vitals",
+      "author": "Web.dev / Google",
+      "url": "https://web.dev/articles/vitals",
+      "license_or_access": "Published reference; not an OSS code claim",
+      "focus": "Performance measurement and layout stability"
+    },
+    {
+      "id": "ftc",
+      "name": "Dark Patterns",
+      "author": "FTC",
+      "url": "https://www.ftc.gov/reports/bringing-dark-patterns-light",
+      "license_or_access": "Public report; not an OSS code claim",
+      "focus": "Transparent choices and consumer protection"
+    }
+  ],
+  "rules": [
+    {
+      "id": "DIR-01",
+      "dimension": "direction",
+      "title": "明确主任务与创意方向",
+      "severity": "critical",
+      "criterion": "在设计前标记主任务、用户、场景和情绪目标；说明选择的视觉语言为何符合任务。",
+      "evidence": "产品 brief / 主路径 / 设计方向理由",
+      "sources": [
+        "impeccable",
+        "taste",
+        "anthropic",
+        "openai"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "DIR-02",
+      "dimension": "direction",
+      "title": "不以模板替代意图",
+      "severity": "major",
+      "criterion": "先从内容关系选择构图，而非默认居中首屏、等宽三卡、渐变；在该场景的两个可行方向中明确取舍。",
+      "evidence": "两种构图草案或原型及取舍记录",
+      "sources": [
+        "anthropic",
+        "taste",
+        "impeccable"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "DIR-03",
+      "dimension": "direction",
+      "title": "建立连续的品牌语言",
+      "severity": "major",
+      "criterion": "同一产品跨页面保持材质、图标、字形、互动反馈与语气一致；允许具备明确作用的变化。",
+      "evidence": "至少两页截图与共享 tokens",
+      "sources": [
+        "openai",
+        "anthropic",
+        "uipro"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "COL-01",
+      "dimension": "color",
+      "title": "用语义色组织界面",
+      "severity": "major",
+      "criterion": "定义背景、表层、正文、弱化、主动作、状态色；避免同一种强调色同时承担冲突语义。",
+      "evidence": "色板 / token 表 / 实际页面示例",
+      "sources": [
+        "uipro",
+        "openai",
+        "impeccable"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "COL-02",
+      "dimension": "color",
+      "title": "状态不依赖颜色独立传达",
+      "severity": "critical",
+      "criterion": "错误、成功、选择等使用文本或可区分形态补充颜色，灰度下仍能判断。",
+      "evidence": "灰度截图及各状态对照",
+      "sources": [
+        "wcag",
+        "vercel"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "COL-03",
+      "dimension": "color",
+      "title": "明暗层次和材质有理由",
+      "severity": "major",
+      "criterion": "使用留白、边界、阴影、对比或纹理建立层次；只在符合品牌与任务的区域用装饰。",
+      "evidence": "正常/暗色模式截图或不适用理由",
+      "sources": [
+        "impeccable",
+        "taste"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "SIZ-01",
+      "dimension": "scale",
+      "title": "用角色定义尺寸等级",
+      "severity": "major",
+      "criterion": "标题、正文、控件、媒体各有稳定大小；相同语义角色尽量统一比例，避免无意义的尺寸跳跃。",
+      "evidence": "字号/尺寸 token 表与实屏截图",
+      "sources": [
+        "uipro",
+        "anthropic"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "SIZ-02",
+      "dimension": "scale",
+      "title": "触摸与鼠标目标可操作",
+      "severity": "critical",
+      "criterion": "验证指针目标满足 WCAG 2.2 AA 的 24×24 CSS px 条件或注明适用例外；触屏优先更宽裕空间并符合平台规范。",
+      "evidence": "目标尺寸或适用例外、触屏验证",
+      "sources": [
+        "wcag",
+        "apg",
+        "vercel"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "SIZ-03",
+      "dimension": "scale",
+      "title": "内容比例服从任务",
+      "severity": "major",
+      "criterion": "图形、文字和操作区围绕最重要的任务分配面积，支持不同屏宽，不用大间距掩盖空内容。",
+      "evidence": "移动/桌面截图和主路径标注",
+      "sources": [
+        "openai",
+        "taste"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "SPA-01",
+      "dimension": "spacing",
+      "title": "用间距表示关系",
+      "severity": "major",
+      "criterion": "同组内容的距离明显小于跨组距离；定义一组间距 token，并用网格对齐主要边缘。",
+      "evidence": "间距 token 与组间对比截图",
+      "sources": [
+        "uipro",
+        "impeccable"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "SPA-02",
+      "dimension": "spacing",
+      "title": "密度符合场景",
+      "severity": "major",
+      "criterion": "数据后台优先扫描效率，品牌内容优先呼吸感，紧凑与宽松有目的而非全局写死。",
+      "evidence": "关键列表/内容区截图与密度理由",
+      "sources": [
+        "impeccable",
+        "taste"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "SPA-03",
+      "dimension": "spacing",
+      "title": "留白是结构而非装饰",
+      "severity": "minor",
+      "criterion": "保留聚焦和可读边距，检查局部的不规则间隔与不必要分隔线。",
+      "evidence": "截图标注 / 视觉走查",
+      "sources": [
+        "impeccable",
+        "anthropic"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "LAY-01",
+      "dimension": "layout",
+      "title": "视觉阅读顺序与任务顺序一致",
+      "severity": "major",
+      "criterion": "在首屏和主要流程中用位置、尺寸、对比组织优先级，并确保 DOM/阅读顺序合理。",
+      "evidence": "首屏、DOM/可访问性树、任务流",
+      "sources": [
+        "openai",
+        "nng",
+        "apg"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "LAY-02",
+      "dimension": "layout",
+      "title": "小屏内容可重排",
+      "severity": "critical",
+      "criterion": "在适用的 WCAG 2.2 AA 重排条件下验证窄宽度与缩放，不产生阻碍阅读或使用的横向滚动；双向表格等例外须注明。",
+      "evidence": "典型手机宽度 / 320 CSS px / 适用例外",
+      "sources": [
+        "wcag",
+        "vercel"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "LAY-03",
+      "dimension": "layout",
+      "title": "故意选择密度与平衡",
+      "severity": "major",
+      "criterion": "构图应适配内容关系；重点可以不对称，次级区域不应争夺相同视觉权重。",
+      "evidence": "桌面、平板、移动截图及取舍",
+      "sources": [
+        "anthropic",
+        "taste",
+        "openai"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "TYP-01",
+      "dimension": "typography",
+      "title": "清晰的排版角色",
+      "severity": "major",
+      "criterion": "使用可读字体和有限的字号/字重角色表达层级；字号、行距、字距按实际字体与语言调校。",
+      "evidence": "字体 token / 两种语言或长文本示例",
+      "sources": [
+        "anthropic",
+        "uipro",
+        "impeccable"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "TYP-02",
+      "dimension": "typography",
+      "title": "阅读区宽度可控",
+      "severity": "major",
+      "criterion": "长正文避免过宽行长，段落留白和标题层级稳定；CJK 不能机械照搬拉丁字母长度规则。",
+      "evidence": "长文截图 / 行宽与阅读测试",
+      "sources": [
+        "impeccable",
+        "vercel"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "TYP-03",
+      "dimension": "typography",
+      "title": "适应缩放与长字符串",
+      "severity": "critical",
+      "criterion": "检查文本放大至 200% 仍可读可用；长标题、数字、URL、错误信息不会被无意义截断。",
+      "evidence": "200% 放大截图及长字符串示例",
+      "sources": [
+        "wcag",
+        "vercel"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "IMG-01",
+      "dimension": "imagery",
+      "title": "图像对内容有贡献",
+      "severity": "major",
+      "criterion": "选择能说明产品价值、支持判断或形成品牌情绪的真实授权素材；避免随机背景或假产品示意误导。",
+      "evidence": "资产来源与授权记录、实际界面截图",
+      "sources": [
+        "taste",
+        "openai"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "IMG-02",
+      "dimension": "imagery",
+      "title": "图标语言一致",
+      "severity": "minor",
+      "criterion": "线宽、比例、圆角与容器对齐统一；图标与文字按视觉重心微调，重要动作有清楚名称。",
+      "evidence": "图标组截图及控件对照",
+      "sources": [
+        "uipro",
+        "impeccable"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "IMG-03",
+      "dimension": "imagery",
+      "title": "内容与图像比例真实",
+      "severity": "major",
+      "criterion": "图像保留合理构图与裁切，避免压扁、变形；确保低宽度和高分辨率下主体清晰。",
+      "evidence": "不同宽度截图、图片比例/清晰度",
+      "sources": [
+        "openai",
+        "vercel"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "INT-01",
+      "dimension": "interaction",
+      "title": "关键控制可理解且实际可用",
+      "severity": "critical",
+      "criterion": "所有关键互动有明确动作名；可见控件真实可操作，不仅依赖 hover/拖动，键盘路径不能被阻塞。",
+      "evidence": "键盘走查 / 触屏路径及完成功能",
+      "sources": [
+        "wcag",
+        "apg",
+        "vercel"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "INT-02",
+      "dimension": "interaction",
+      "title": "关键状态覆盖",
+      "severity": "major",
+      "criterion": "为加载、空、已完成、错误、禁用和处理中按实际业务选取状态；反馈说明发生了什么及可做什么。",
+      "evidence": "状态截图、实际任务测试",
+      "sources": [
+        "nng",
+        "impeccable"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "INT-03",
+      "dimension": "interaction",
+      "title": "危险动作可恢复",
+      "severity": "critical",
+      "criterion": "提交、删除、支付等根据风险设置确认、撤销或复核；不因模糊反馈产生重复操作。",
+      "evidence": "真实或沙盒任务测试、错误恢复记录",
+      "sources": [
+        "nng",
+        "vercel",
+        "wcag"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "MOT-01",
+      "dimension": "motion",
+      "title": "动效服务方向、关系或反馈",
+      "severity": "major",
+      "criterion": "为进入/退出、状态变更、反馈分别说明目的，少量主叙事动画优先于处处浮动；动画不能掩盖内容。",
+      "evidence": "动效目的表 / 实屏录像",
+      "sources": [
+        "impeccable",
+        "taste",
+        "anthropic"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "MOT-02",
+      "dimension": "motion",
+      "title": "时间节奏与性能稳定",
+      "severity": "major",
+      "criterion": "短反馈与长叙事采用不同的时间和曲线；避免大面积布局抖动，优先 transform/opacity 或经测量的方案。",
+      "evidence": "时间轴/缓动定义、性能录制",
+      "sources": [
+        "vercel",
+        "impeccable"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "MOT-03",
+      "dimension": "motion",
+      "title": "减少动效与控制",
+      "severity": "critical",
+      "criterion": "遵循 prefers-reduced-motion，必要时提供立即结束或暂停控制；不会产生无法绕开的闪烁、滚动或自动运动。",
+      "evidence": "减少动效实测、自动运动控制验证",
+      "sources": [
+        "wcag",
+        "vercel"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "PSY-01",
+      "dimension": "psychology",
+      "title": "减轻认知负担",
+      "severity": "major",
+      "criterion": "优先呈现与当下任务相关的信息，将复杂选项渐进展开；不把所有选项当成同等重要。",
+      "evidence": "主任务测试、选择数量与分组解释",
+      "sources": [
+        "laws",
+        "nng"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "PSY-02",
+      "dimension": "psychology",
+      "title": "符合已有心智模型",
+      "severity": "major",
+      "criterion": "导航、名称和反馈用用户能理解的表达；需要创新时给清晰提示和可回退方式。",
+      "evidence": "目标用户任务测试、导航命名解释",
+      "sources": [
+        "laws",
+        "nng"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "PSY-03",
+      "dimension": "psychology",
+      "title": "形成有意义的反馈闭环",
+      "severity": "minor",
+      "criterion": "重要进度可见，让用户知道下一步；在流程完成后明确结果，避免无意义的奖励或强制刺激。",
+      "evidence": "任务路径/完成反馈截图",
+      "sources": [
+        "laws",
+        "nng"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "ACC-01",
+      "dimension": "accessibility",
+      "title": "正文与控件对比度",
+      "severity": "critical",
+      "criterion": "按 WCAG 2.2 AA 测量适用的文字对比度：普通文字至少 4.5:1，大文字至少 3:1；适用非文本控件按相应准则。",
+      "evidence": "逐项对比度测量、背景色与例外依据",
+      "sources": [
+        "wcag",
+        "vercel"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "ACC-02",
+      "dimension": "accessibility",
+      "title": "键盘焦点和语义",
+      "severity": "critical",
+      "criterion": "关键流程可用键盘完成；焦点可见且不被遮挡，顺序合理；有必要的可访问名称和角色。",
+      "evidence": "键盘实测、焦点截图、语义检验",
+      "sources": [
+        "wcag",
+        "apg",
+        "vercel"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "ACC-03",
+      "dimension": "accessibility",
+      "title": "媒体与输入有替代方式",
+      "severity": "critical",
+      "criterion": "给有信息意义的图像可用替代文本、表单明确标签、错误解释；多媒体按适用标准提供替代。",
+      "evidence": "语义树检查、表单/媒体测试",
+      "sources": [
+        "wcag",
+        "apg"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "PER-01",
+      "dimension": "performance",
+      "title": "真实设备可测的性能预算",
+      "severity": "major",
+      "criterion": "定义对应场景的加载、互动和视觉稳定性预算；生产阶段优先使用真实用户数据，开发阶段记录实验条件。",
+      "evidence": "LCP/INP/CLS 或场景性能证据与预算",
+      "sources": [
+        "vitals",
+        "vercel"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "PER-02",
+      "dimension": "performance",
+      "title": "资源有合理加载策略",
+      "severity": "major",
+      "criterion": "图像尺寸固定或预留比例，按需加载，动效仅在需要时启用；优先避免布局突变和阻塞操作。",
+      "evidence": "网络/性能工具记录与截图",
+      "sources": [
+        "vitals",
+        "openai"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "PER-03",
+      "dimension": "performance",
+      "title": "弱网与长内容也能继续",
+      "severity": "major",
+      "criterion": "测试慢网、断网、空数据、长内容、错误恢复；不因漂亮动画阻止核心任务。",
+      "evidence": "弱网与失败测试记录",
+      "sources": [
+        "vercel",
+        "impeccable"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "ETH-01",
+      "dimension": "ethics",
+      "title": "真实价格和选择",
+      "severity": "critical",
+      "criterion": "涉及交易或订阅时，在确认前清晰展示总价、条件与取消路径；营销承诺与交付一致。",
+      "evidence": "测试结账/订阅路径、价格说明或不适用理由",
+      "sources": [
+        "ftc",
+        "nng"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "ETH-02",
+      "dimension": "ethics",
+      "title": "不利用误导或强迫提高转化",
+      "severity": "critical",
+      "criterion": "不采用虚假倒计时、假库存、隐藏拒绝、误导性默认选择或阻止取消的布局。",
+      "evidence": "弹窗、订阅/同意控件或相关流程审查",
+      "sources": [
+        "ftc",
+        "laws"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    },
+    {
+      "id": "ETH-03",
+      "dimension": "ethics",
+      "title": "自主与数据最小化",
+      "severity": "major",
+      "criterion": "明确收集信息的用途；避免非必要步骤与数据，以用户任务成功和满意为目标。",
+      "evidence": "表单、权限请求、用户路径说明",
+      "sources": [
+        "ftc",
+        "nng"
+      ],
+      "applicability": "按实际产品功能评估；不适用须说明理由，不能用来逃避关键检查。"
+    }
+  ]
+}

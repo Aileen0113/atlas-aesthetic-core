@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "profiles": [
+    {
+      "id": "product",
+      "name": "数字产品 / SaaS",
+      "intent": "高频流程、导航与状态、稳定而清楚的任务体验",
+      "weights": {
+        "direction": 8,
+        "color": 7,
+        "scale": 6,
+        "spacing": 8,
+        "layout": 10,
+        "typography": 8,
+        "imagery": 4,
+        "interaction": 14,
+        "motion": 5,
+        "psychology": 9,
+        "accessibility": 10,
+        "performance": 8,
+        "ethics": 3
+      }
+    },
+    {
+      "id": "editorial",
+      "name": "编辑出版 / 内容",
+      "intent": "精致排版、阅读连贯、叙事与创意方向",
+      "weights": {
+        "direction": 12,
+        "color": 8,
+        "scale": 6,
+        "spacing": 8,
+        "layout": 10,
+        "typography": 16,
+        "imagery": 11,
+        "interaction": 5,
+        "motion": 4,
+        "psychology": 6,
+        "accessibility": 9,
+        "performance": 4,
+        "ethics": 1
+      }
+    },
+    {
+      "id": "commerce",
+      "name": "电商 / 订阅服务",
+      "intent": "真实商品与价格、比较决策、可靠结账",
+      "weights": {
+        "direction": 6,
+        "color": 7,
+        "scale": 6,
+        "spacing": 6,
+        "layout": 9,
+        "typography": 7,
+        "imagery": 9,
+        "interaction": 12,
+        "motion": 4,
+        "psychology": 8,
+        "accessibility": 9,
+        "performance": 6,
+        "ethics": 11
+      }
+    },
+    {
+      "id": "landing",
+      "name": "品牌官网 / 活动",
+      "intent": "清晰定位、差异化艺术方向、真实价值主张",
+      "weights": {
+        "direction": 14,
+        "color": 10,
+        "scale": 7,
+        "spacing": 8,
+        "layout": 10,
+        "typography": 9,
+        "imagery": 12,
+        "interaction": 6,
+        "motion": 7,
+        "psychology": 5,
+        "accessibility": 5,
+        "performance": 5,
+        "ethics": 2
+      }
+    },
+    {
+      "id": "mobile",
+      "name": "移动端 / 工具",
+      "intent": "小屏可用、触控与可访问性、反馈直接",
+      "weights": {
+        "direction": 6,
+        "color": 7,
+        "scale": 10,
+        "spacing": 6,
+        "layout": 10,
+        "typography": 9,
+        "imagery": 5,
+        "interaction": 13,
+        "motion": 6,
+        "psychology": 9,
+        "accessibility": 10,
+        "performance": 6,
+        "ethics": 3
+      }
+    }
+  ]
+}

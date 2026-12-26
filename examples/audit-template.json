@@ -1,0 +1,241 @@
+{
+  "profile": "product",
+  "project": "",
+  "reviewer": "",
+  "evidence": [
+    {
+      "rule": "DIR-01",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "DIR-02",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "DIR-03",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "COL-01",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "COL-02",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "COL-03",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "SIZ-01",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "SIZ-02",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "SIZ-03",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "SPA-01",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "SPA-02",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "SPA-03",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "LAY-01",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "LAY-02",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "LAY-03",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "TYP-01",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "TYP-02",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "TYP-03",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "IMG-01",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "IMG-02",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "IMG-03",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "INT-01",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "INT-02",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "INT-03",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "MOT-01",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "MOT-02",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "MOT-03",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "PSY-01",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "PSY-02",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "PSY-03",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "ACC-01",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "ACC-02",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "ACC-03",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "PER-01",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "PER-02",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "PER-03",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "ETH-01",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "ETH-02",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "rule": "ETH-03",
+      "status": "unreviewed",
+      "evidence": "",
+      "notes": ""
+    }
+  ]
+}
